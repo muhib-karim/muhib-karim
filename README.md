@@ -24,7 +24,7 @@
 
 I work on AI engineering and software verification and validation (V&V). I came to software through automotive test engineering, so I build tools the way I was trained to test: written requirements, repeatable checks, and raw evidence someone else can inspect.
 
-Portfolio & interactive catalog: **[muhibkarim.biz.id](https://muhibkarim.biz.id)** · Open to AI engineering and V&V roles in Australia.
+Portfolio & interactive catalog: **[muhibkarim.me](https://muhibkarim.me)** · Open to AI engineering and V&V roles in Australia.
 
 <p align="center">
   <img src="assets/brand/poster.png" alt="Core engineering domains and shipped systems" width="100%">
