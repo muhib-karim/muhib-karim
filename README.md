@@ -32,6 +32,10 @@ Portfolio & interactive catalog: **[muhibkarim.biz.id](https://muhibkarim.biz.id
 
 ## Verified Traction
 
+<p align="center">
+  <img src="./docs/portfolio-stats.svg" alt="Live public portfolio scorecard for muhib-karim" width="100%">
+</p>
+
 | Project / Platform | Verified Scale | Live Link |
 | --- | --- | --- |
 | **Rambler-Bangla** | **13,000+** release downloads | [GitHub Releases](https://github.com/muhib-karim/Rambler-Bangla/releases) |

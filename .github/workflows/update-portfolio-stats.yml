@@ -1,0 +1,52 @@
+name: Update Live Portfolio Scorecard
+
+on:
+  schedule:
+    # Daily refresh at 06:00 UTC (only commits when metrics actually change).
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-portfolio-stats
+  cancel-in-progress: false
+
+jobs:
+  refresh-portfolio-stats:
+    name: Refresh live portfolio scorecard
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Generate docs/portfolio-stats.svg and docs/portfolio-stats.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/generate_portfolio_stats.py \
+            --out-svg docs/portfolio-stats.svg \
+            --out-json docs/portfolio-stats.json \
+            --preserve-timestamp-if-unchanged
+      - name: Validate SVG XML and unit tests
+        run: |
+          python3 -c "import xml.etree.ElementTree as ET; ET.parse('docs/portfolio-stats.svg')"
+          python3 -m unittest tests/test_portfolio_stats.py -v
+      - name: Commit updated scorecard when changed
+        run: |
+          if git diff --quiet docs/portfolio-stats.svg docs/portfolio-stats.json; then
+            echo "No metric changes since last refresh."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/portfolio-stats.svg docs/portfolio-stats.json
+          git commit -m "chore(stats): refresh live portfolio scorecard [skip ci]"
+          git push origin main
