@@ -13,6 +13,13 @@
   <a href="#how-i-work"><img src="assets/brand/btn-standards.svg" alt="How I Work"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/muhib-karim/muhib-karim/stargazers"><img src="https://img.shields.io/github/stars/muhib-karim/muhib-karim?style=for-the-badge&color=FBBF24&label=Stars" alt="GitHub Stars"></a>
+  <a href="https://github.com/muhib-karim/muhib-karim/network/members"><img src="https://img.shields.io/github/forks/muhib-karim/muhib-karim?style=for-the-badge&color=38BDF8&label=Forks" alt="GitHub Forks"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/muhib-karim/muhib-karim?style=for-the-badge&color=A78BFA&label=License" alt="License: MIT"></a>
+  <a href="https://buymeacoffee.com/muhib.karim"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=071222&labelColor=0B192E" alt="Buy Me a Coffee"></a>
+</p>
+
 # muhib-karim
 
 I work on AI engineering and software verification and validation (V&V). I came to software through automotive test engineering, so I build tools the way I was trained to test: written requirements, repeatable checks, and raw evidence someone else can inspect.
@@ -72,3 +79,14 @@ Open to AI engineering and V&V roles in Australia.
 - **Automated security and CI:** every public repository runs CI, CodeQL static analysis, and Dependabot checks; every badge links directly to workflow runs.
 
 **Core stack:** Rust (Tauri, PyO3, N-API, WebAssembly), Python (pytest, pydantic, httpx), TypeScript (React, Remotion, Vitest), JavaScript (Node.js, Express), Kotlin (Jetpack Compose), SwiftUI, C# (.NET 8, WPF), Ruby on Rails, PowerShell, tree-sitter, sherpa-onnx, ONNX Runtime Web, MCP, GitHub Actions.
+
+## Support
+
+<p align="center">
+  If <strong>muhib-karim's open-source work</strong> saves you time, consider supporting ongoing development:
+</p>
+<p align="center">
+  <a href="https://buymeacoffee.com/muhib.karim" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="48">
+  </a>
+</p>
