@@ -1,15 +1,15 @@
 {
   "owner": "muhib-karim",
-  "generated_at": "2026-12-17T01:13:30Z",
+  "generated_at": "2026-12-17T01:34:05Z",
   "public_repos": 32,
   "active_public_repos": 28,
   "archived_public_repos": 4,
   "total_stars": 33,
   "total_forks": 16,
   "published_releases": 193,
-  "github_release_downloads": 15470,
+  "github_release_downloads": 15505,
   "open_vsx_downloads": 12091,
-  "total_verified_downloads": 27561,
+  "total_verified_downloads": 27596,
   "open_vsx_extensions": [
     {
       "id": "ai-dev-2024/claude-proxy-status",
@@ -27,8 +27,8 @@
   "top_projects": [
     {
       "name": "Rambler-Bangla",
-      "total_downloads": 13646,
-      "github_downloads": 13646,
+      "total_downloads": 13654,
+      "github_downloads": 13654,
       "open_vsx_downloads": 0,
       "stars": 13,
       "forks": 0,
@@ -57,8 +57,8 @@
     },
     {
       "name": "humming-keyboard",
-      "total_downloads": 582,
-      "github_downloads": 582,
+      "total_downloads": 609,
+      "github_downloads": 609,
       "open_vsx_downloads": 0,
       "stars": 1,
       "forks": 3,
@@ -83,9 +83,9 @@
       "stars": 13,
       "forks": 0,
       "releases": 79,
-      "github_downloads": 13646,
+      "github_downloads": 13654,
       "open_vsx_downloads": 0,
-      "total_downloads": 13646,
+      "total_downloads": 13654,
       "source": "GitHub Releases"
     },
     {
@@ -116,9 +116,9 @@
       "stars": 1,
       "forks": 3,
       "releases": 7,
-      "github_downloads": 582,
+      "github_downloads": 609,
       "open_vsx_downloads": 0,
-      "total_downloads": 582,
+      "total_downloads": 609,
       "source": "GitHub Releases"
     },
     {
