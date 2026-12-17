@@ -1,45 +1,45 @@
 {
   "owner": "muhib-karim",
-  "generated_at": "2026-12-16T19:46:33Z",
+  "generated_at": "2026-12-17T01:13:30Z",
   "public_repos": 32,
-  "active_public_repos": 30,
-  "archived_public_repos": 2,
-  "total_stars": 32,
+  "active_public_repos": 28,
+  "archived_public_repos": 4,
+  "total_stars": 33,
   "total_forks": 16,
-  "published_releases": 190,
-  "github_release_downloads": 15185,
-  "open_vsx_downloads": 12088,
-  "total_verified_downloads": 27273,
+  "published_releases": 193,
+  "github_release_downloads": 15470,
+  "open_vsx_downloads": 12091,
+  "total_verified_downloads": 27561,
   "open_vsx_extensions": [
     {
       "id": "ai-dev-2024/claude-proxy-status",
       "repo": "Claude-Proxy-Extension",
       "version": "4.3.0",
-      "downloads": 10561
+      "downloads": 10563
     },
     {
       "id": "ai-dev-2024/antigravity-workflow-kit",
       "repo": "antigravity-workflow-kit",
       "version": "3.0.2",
-      "downloads": 1527
+      "downloads": 1528
     }
   ],
   "top_projects": [
     {
       "name": "Rambler-Bangla",
-      "total_downloads": 13405,
-      "github_downloads": 13405,
+      "total_downloads": 13646,
+      "github_downloads": 13646,
       "open_vsx_downloads": 0,
-      "stars": 12,
+      "stars": 13,
       "forks": 0,
-      "releases": 77,
+      "releases": 79,
       "source": "GitHub Releases"
     },
     {
       "name": "Claude-Proxy-Extension",
-      "total_downloads": 10563,
+      "total_downloads": 10565,
       "github_downloads": 2,
-      "open_vsx_downloads": 10561,
+      "open_vsx_downloads": 10563,
       "stars": 0,
       "forks": 0,
       "releases": 1,
@@ -47,9 +47,9 @@
     },
     {
       "name": "antigravity-workflow-kit",
-      "total_downloads": 1562,
+      "total_downloads": 1563,
       "github_downloads": 35,
-      "open_vsx_downloads": 1527,
+      "open_vsx_downloads": 1528,
       "stars": 0,
       "forks": 0,
       "releases": 7,
@@ -80,12 +80,12 @@
     {
       "name": "Rambler-Bangla",
       "archived": false,
-      "stars": 12,
+      "stars": 13,
       "forks": 0,
-      "releases": 77,
-      "github_downloads": 13405,
+      "releases": 79,
+      "github_downloads": 13646,
       "open_vsx_downloads": 0,
-      "total_downloads": 13405,
+      "total_downloads": 13646,
       "source": "GitHub Releases"
     },
     {
@@ -95,8 +95,8 @@
       "forks": 0,
       "releases": 1,
       "github_downloads": 2,
-      "open_vsx_downloads": 10561,
-      "total_downloads": 10563,
+      "open_vsx_downloads": 10563,
+      "total_downloads": 10565,
       "source": "Open VSX + GitHub"
     },
     {
@@ -106,8 +106,8 @@
       "forks": 0,
       "releases": 7,
       "github_downloads": 35,
-      "open_vsx_downloads": 1527,
-      "total_downloads": 1562,
+      "open_vsx_downloads": 1528,
+      "total_downloads": 1563,
       "source": "Open VSX + GitHub"
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "name": "sonu",
-      "archived": false,
+      "archived": true,
       "stars": 2,
       "forks": 0,
       "releases": 4,
@@ -155,14 +155,25 @@
       "source": "GitHub Releases"
     },
     {
+      "name": "shobdo",
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "releases": 4,
+      "github_downloads": 73,
+      "open_vsx_downloads": 0,
+      "total_downloads": 73,
+      "source": "GitHub Releases"
+    },
+    {
       "name": "google-photos-toolbox",
       "archived": false,
       "stars": 1,
       "forks": 0,
       "releases": 6,
-      "github_downloads": 63,
+      "github_downloads": 69,
       "open_vsx_downloads": 0,
-      "total_downloads": 63,
+      "total_downloads": 69,
       "source": "GitHub Releases"
     },
     {
@@ -174,17 +185,6 @@
       "github_downloads": 43,
       "open_vsx_downloads": 0,
       "total_downloads": 43,
-      "source": "GitHub Releases"
-    },
-    {
-      "name": "shobdo",
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "releases": 3,
-      "github_downloads": 35,
-      "open_vsx_downloads": 0,
-      "total_downloads": 35,
       "source": "GitHub Releases"
     },
     {
@@ -409,7 +409,7 @@
     },
     {
       "name": "VoiceDicatationCodex",
-      "archived": false,
+      "archived": true,
       "stars": 0,
       "forks": 0,
       "releases": 0,
