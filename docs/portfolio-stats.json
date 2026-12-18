@@ -1,45 +1,45 @@
 {
   "owner": "muhib-karim",
-  "generated_at": "2026-12-17T12:10:43Z",
-  "public_repos": 32,
-  "active_public_repos": 28,
+  "generated_at": "2026-12-18T11:49:59Z",
+  "public_repos": 33,
+  "active_public_repos": 29,
   "archived_public_repos": 4,
-  "total_stars": 33,
+  "total_stars": 34,
   "total_forks": 16,
-  "published_releases": 194,
-  "github_release_downloads": 15989,
-  "open_vsx_downloads": 12099,
-  "total_verified_downloads": 28088,
+  "published_releases": 206,
+  "github_release_downloads": 17386,
+  "open_vsx_downloads": 12127,
+  "total_verified_downloads": 29513,
   "open_vsx_extensions": [
     {
       "id": "ai-dev-2024/claude-proxy-status",
       "repo": "Claude-Proxy-Extension",
       "version": "4.3.0",
-      "downloads": 10568
+      "downloads": 10588
     },
     {
       "id": "ai-dev-2024/antigravity-workflow-kit",
       "repo": "antigravity-workflow-kit",
       "version": "3.0.2",
-      "downloads": 1531
+      "downloads": 1539
     }
   ],
   "top_projects": [
     {
       "name": "Rambler-Bangla",
-      "total_downloads": 14133,
-      "github_downloads": 14133,
+      "total_downloads": 15306,
+      "github_downloads": 15306,
       "open_vsx_downloads": 0,
       "stars": 13,
       "forks": 0,
-      "releases": 80,
+      "releases": 85,
       "source": "GitHub Releases"
     },
     {
       "name": "Claude-Proxy-Extension",
-      "total_downloads": 10570,
+      "total_downloads": 10590,
       "github_downloads": 2,
-      "open_vsx_downloads": 10568,
+      "open_vsx_downloads": 10588,
       "stars": 0,
       "forks": 0,
       "releases": 1,
@@ -47,9 +47,9 @@
     },
     {
       "name": "antigravity-workflow-kit",
-      "total_downloads": 1566,
-      "github_downloads": 35,
-      "open_vsx_downloads": 1531,
+      "total_downloads": 1576,
+      "github_downloads": 37,
+      "open_vsx_downloads": 1539,
       "stars": 0,
       "forks": 0,
       "releases": 7,
@@ -57,12 +57,12 @@
     },
     {
       "name": "humming-keyboard",
-      "total_downloads": 612,
-      "github_downloads": 612,
+      "total_downloads": 734,
+      "github_downloads": 734,
       "open_vsx_downloads": 0,
       "stars": 1,
       "forks": 3,
-      "releases": 7,
+      "releases": 9,
       "source": "GitHub Releases"
     },
     {
@@ -82,10 +82,10 @@
       "archived": false,
       "stars": 13,
       "forks": 0,
-      "releases": 80,
-      "github_downloads": 14133,
+      "releases": 85,
+      "github_downloads": 15306,
       "open_vsx_downloads": 0,
-      "total_downloads": 14133,
+      "total_downloads": 15306,
       "source": "GitHub Releases"
     },
     {
@@ -95,8 +95,8 @@
       "forks": 0,
       "releases": 1,
       "github_downloads": 2,
-      "open_vsx_downloads": 10568,
-      "total_downloads": 10570,
+      "open_vsx_downloads": 10588,
+      "total_downloads": 10590,
       "source": "Open VSX + GitHub"
     },
     {
@@ -105,9 +105,9 @@
       "stars": 0,
       "forks": 0,
       "releases": 7,
-      "github_downloads": 35,
-      "open_vsx_downloads": 1531,
-      "total_downloads": 1566,
+      "github_downloads": 37,
+      "open_vsx_downloads": 1539,
+      "total_downloads": 1576,
       "source": "Open VSX + GitHub"
     },
     {
@@ -115,10 +115,10 @@
       "archived": false,
       "stars": 1,
       "forks": 3,
-      "releases": 7,
-      "github_downloads": 612,
+      "releases": 9,
+      "github_downloads": 734,
       "open_vsx_downloads": 0,
-      "total_downloads": 612,
+      "total_downloads": 734,
       "source": "GitHub Releases"
     },
     {
@@ -137,10 +137,10 @@
       "archived": false,
       "stars": 0,
       "forks": 0,
-      "releases": 27,
-      "github_downloads": 206,
+      "releases": 30,
+      "github_downloads": 225,
       "open_vsx_downloads": 0,
-      "total_downloads": 206,
+      "total_downloads": 225,
       "source": "GitHub Releases"
     },
     {
@@ -148,10 +148,10 @@
       "archived": false,
       "stars": 0,
       "forks": 0,
-      "releases": 25,
-      "github_downloads": 170,
+      "releases": 26,
+      "github_downloads": 194,
       "open_vsx_downloads": 0,
-      "total_downloads": 170,
+      "total_downloads": 194,
       "source": "GitHub Releases"
     },
     {
@@ -160,9 +160,9 @@
       "stars": 0,
       "forks": 0,
       "releases": 4,
-      "github_downloads": 73,
+      "github_downloads": 120,
       "open_vsx_downloads": 0,
-      "total_downloads": 73,
+      "total_downloads": 120,
       "source": "GitHub Releases"
     },
     {
@@ -171,9 +171,9 @@
       "stars": 1,
       "forks": 0,
       "releases": 6,
-      "github_downloads": 69,
+      "github_downloads": 77,
       "open_vsx_downloads": 0,
-      "total_downloads": 69,
+      "total_downloads": 77,
       "source": "GitHub Releases"
     },
     {
@@ -259,9 +259,9 @@
       "stars": 0,
       "forks": 0,
       "releases": 1,
-      "github_downloads": 3,
+      "github_downloads": 5,
       "open_vsx_downloads": 0,
-      "total_downloads": 3,
+      "total_downloads": 5,
       "source": "GitHub Releases"
     },
     {
@@ -273,6 +273,17 @@
       "github_downloads": 1,
       "open_vsx_downloads": 0,
       "total_downloads": 1,
+      "source": "GitHub Releases"
+    },
+    {
+      "name": "bounty-radar",
+      "archived": false,
+      "stars": 1,
+      "forks": 0,
+      "releases": 0,
+      "github_downloads": 0,
+      "open_vsx_downloads": 0,
+      "total_downloads": 0,
       "source": "GitHub Releases"
     },
     {
@@ -325,17 +336,6 @@
       "stars": 0,
       "forks": 0,
       "releases": 1,
-      "github_downloads": 0,
-      "open_vsx_downloads": 0,
-      "total_downloads": 0,
-      "source": "GitHub Releases"
-    },
-    {
-      "name": "bounty-radar",
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "releases": 0,
       "github_downloads": 0,
       "open_vsx_downloads": 0,
       "total_downloads": 0,
@@ -402,6 +402,17 @@
       "stars": 0,
       "forks": 0,
       "releases": 0,
+      "github_downloads": 0,
+      "open_vsx_downloads": 0,
+      "total_downloads": 0,
+      "source": "GitHub Releases"
+    },
+    {
+      "name": "readbell",
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "releases": 1,
       "github_downloads": 0,
       "open_vsx_downloads": 0,
       "total_downloads": 0,
