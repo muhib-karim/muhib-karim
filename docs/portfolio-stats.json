@@ -1,45 +1,45 @@
 {
   "owner": "muhib-karim",
-  "generated_at": "2026-12-23T12:56:16Z",
+  "generated_at": "2026-12-24T13:00:25Z",
   "public_repos": 33,
   "active_public_repos": 29,
   "archived_public_repos": 4,
-  "total_stars": 37,
+  "total_stars": 39,
   "total_forks": 16,
   "published_releases": 227,
-  "github_release_downloads": 21560,
-  "open_vsx_downloads": 12297,
-  "total_verified_downloads": 33857,
+  "github_release_downloads": 21797,
+  "open_vsx_downloads": 12341,
+  "total_verified_downloads": 34138,
   "open_vsx_extensions": [
     {
       "id": "ai-dev-2024/claude-proxy-status",
       "repo": "Claude-Proxy-Extension",
       "version": "4.3.0",
-      "downloads": 10725
+      "downloads": 10761
     },
     {
       "id": "ai-dev-2024/antigravity-workflow-kit",
       "repo": "antigravity-workflow-kit",
       "version": "3.0.2",
-      "downloads": 1572
+      "downloads": 1580
     }
   ],
   "top_projects": [
     {
       "name": "Rambler-Bangla",
-      "total_downloads": 18754,
-      "github_downloads": 18754,
+      "total_downloads": 18977,
+      "github_downloads": 18977,
       "open_vsx_downloads": 0,
-      "stars": 15,
+      "stars": 16,
       "forks": 0,
       "releases": 91,
       "source": "GitHub Releases"
     },
     {
       "name": "Claude-Proxy-Extension",
-      "total_downloads": 10734,
+      "total_downloads": 10770,
       "github_downloads": 9,
-      "open_vsx_downloads": 10725,
+      "open_vsx_downloads": 10761,
       "stars": 0,
       "forks": 0,
       "releases": 1,
@@ -47,9 +47,9 @@
     },
     {
       "name": "antigravity-workflow-kit",
-      "total_downloads": 1609,
+      "total_downloads": 1617,
       "github_downloads": 37,
-      "open_vsx_downloads": 1572,
+      "open_vsx_downloads": 1580,
       "stars": 0,
       "forks": 0,
       "releases": 7,
@@ -57,8 +57,8 @@
     },
     {
       "name": "humming-keyboard",
-      "total_downloads": 1228,
-      "github_downloads": 1228,
+      "total_downloads": 1232,
+      "github_downloads": 1232,
       "open_vsx_downloads": 0,
       "stars": 1,
       "forks": 3,
@@ -80,12 +80,12 @@
     {
       "name": "Rambler-Bangla",
       "archived": false,
-      "stars": 15,
+      "stars": 16,
       "forks": 0,
       "releases": 91,
-      "github_downloads": 18754,
+      "github_downloads": 18977,
       "open_vsx_downloads": 0,
-      "total_downloads": 18754,
+      "total_downloads": 18977,
       "source": "GitHub Releases"
     },
     {
@@ -95,8 +95,8 @@
       "forks": 0,
       "releases": 1,
       "github_downloads": 9,
-      "open_vsx_downloads": 10725,
-      "total_downloads": 10734,
+      "open_vsx_downloads": 10761,
+      "total_downloads": 10770,
       "source": "Open VSX + GitHub"
     },
     {
@@ -106,8 +106,8 @@
       "forks": 0,
       "releases": 7,
       "github_downloads": 37,
-      "open_vsx_downloads": 1572,
-      "total_downloads": 1609,
+      "open_vsx_downloads": 1580,
+      "total_downloads": 1617,
       "source": "Open VSX + GitHub"
     },
     {
@@ -116,9 +116,9 @@
       "stars": 1,
       "forks": 3,
       "releases": 17,
-      "github_downloads": 1228,
+      "github_downloads": 1232,
       "open_vsx_downloads": 0,
-      "total_downloads": 1228,
+      "total_downloads": 1232,
       "source": "GitHub Releases"
     },
     {
@@ -149,20 +149,20 @@
       "stars": 0,
       "forks": 0,
       "releases": 30,
-      "github_downloads": 246,
+      "github_downloads": 249,
       "open_vsx_downloads": 0,
-      "total_downloads": 246,
+      "total_downloads": 249,
       "source": "GitHub Releases"
     },
     {
       "name": "shobdo",
       "archived": false,
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "releases": 4,
-      "github_downloads": 157,
+      "github_downloads": 159,
       "open_vsx_downloads": 0,
-      "total_downloads": 157,
+      "total_downloads": 159,
       "source": "GitHub Releases"
     },
     {
@@ -193,9 +193,9 @@
       "stars": 0,
       "forks": 0,
       "releases": 3,
-      "github_downloads": 46,
+      "github_downloads": 50,
       "open_vsx_downloads": 0,
-      "total_downloads": 46,
+      "total_downloads": 50,
       "source": "GitHub Releases"
     },
     {
@@ -254,22 +254,22 @@
       "source": "GitHub Releases"
     },
     {
-      "name": "codegraph",
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "releases": 3,
-      "github_downloads": 5,
-      "open_vsx_downloads": 0,
-      "total_downloads": 5,
-      "source": "GitHub Releases"
-    },
-    {
       "name": "dsh-auto-resume",
       "archived": false,
       "stars": 0,
       "forks": 0,
       "releases": 4,
+      "github_downloads": 6,
+      "open_vsx_downloads": 0,
+      "total_downloads": 6,
+      "source": "GitHub Releases"
+    },
+    {
+      "name": "codegraph",
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "releases": 3,
       "github_downloads": 5,
       "open_vsx_downloads": 0,
       "total_downloads": 5,
