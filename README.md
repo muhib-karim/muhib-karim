@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/muhib-karim/muhib-karim/stargazers"><img src="https://img.shields.io/github/stars/muhib-karim/muhib-karim?style=for-the-badge&color=FBBF24&label=Stars" alt="GitHub Stars"></a>
-  <a href="https://github.com/muhib-karim/muhib-karim/network/members"><img src="https://img.shields.io/github/forks/muhib-karim/muhib-karim?style=for-the-badge&color=38BDF8&label=Forks" alt="GitHub Forks"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/muhib-karim/muhib-karim?style=for-the-badge&color=A78BFA&label=License" alt="License: MIT"></a>
-  <a href="https://buymeacoffee.com/muhib.karim"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=071222&labelColor=0B192E" alt="Buy Me a Coffee"></a>
+  <a href="https://github.com/muhib-karim/muhib-karim/stargazers"><img src="docs/badge-stars.svg" alt="GitHub Stars"></a>
+  <a href="https://github.com/muhib-karim/muhib-karim/network/members"><img src="docs/badge-forks.svg" alt="GitHub Forks"></a>
+  <a href="LICENSE"><img src="docs/badge-license.svg" alt="License: MIT"></a>
+  <a href="https://buymeacoffee.com/muhib.karim"><img src="docs/badge-buy-me-a-coffee.svg" alt="Buy Me a Coffee"></a>
 </p>
 
 # muhib-karim
@@ -38,15 +38,15 @@ Portfolio & interactive catalog: **[muhibkarim.me](https://muhibkarim.me)** · O
 
 | Project / Platform | Verified Scale | Live Link |
 | --- | --- | --- |
-| **Rambler-Bangla** | **13,000+** release downloads | [GitHub Releases](https://github.com/muhib-karim/Rambler-Bangla/releases) |
-| **Open VSX Extensions** (`Claude-Proxy-Extension` & `antigravity-workflow-kit`) | **12,000+** combined downloads | [Claude-Proxy-Extension](https://open-vsx.org/extension/ai-dev-2024/claude-proxy-status) · [antigravity-workflow-kit](https://open-vsx.org/extension/ai-dev-2024/antigravity-workflow-kit) |
-| **Humming Keyboard** | **580+** release downloads | [GitHub Releases](https://github.com/muhib-karim/humming-keyboard/releases) |
+| **Rambler-Bangla** | **22,000+** release downloads | [GitHub Releases](https://github.com/muhib-karim/Rambler-Bangla/releases) |
+| **Open VSX Extensions** (`Claude-Proxy-Extension` & `antigravity-workflow-kit`) | **12,400+** combined downloads | [Claude-Proxy-Extension](https://open-vsx.org/extension/ai-dev-2024/claude-proxy-status) · [antigravity-workflow-kit](https://open-vsx.org/extension/ai-dev-2024/antigravity-workflow-kit) |
+| **Humming Keyboard** | **1,300+** release downloads | [GitHub Releases](https://github.com/muhib-karim/humming-keyboard/releases) |
 
 ## Flagship Products
 
 - **[humming-keyboard](https://github.com/muhib-karim/humming-keyboard)** (`v2.1.0`): **active 5-platform flagship** for private offline voice dictation, developer vocabulary & compound fusion (`vocab.rs`), anti-aliased sinc DSP & idle RAM unload, Command Mode, botless Meeting Notepad, Whisper Mode, and built-in loopback MCP server across Android (FlorisBoard + Parakeet + Bangla phonetic), iOS, Windows, macOS, and Linux, powered by `rust/humming-core`. [Site](https://muhib-karim.github.io/humming-keyboard/) [![CI](https://github.com/muhib-karim/humming-keyboard/actions/workflows/quality.yml/badge.svg)](https://github.com/muhib-karim/humming-keyboard/actions/workflows/quality.yml)
 - **[shobdo](https://github.com/muhib-karim/shobdo)**: tiny open-source Bangla speech (18 MB) and Banglish/code-mix/dialect neural models (40 MB) running 100% locally in the browser via ONNX Runtime Web. Apache-2.0. [Site](https://muhib-karim.github.io/shobdo/) [![CI](https://github.com/muhib-karim/shobdo/actions/workflows/ci.yml/badge.svg)](https://github.com/muhib-karim/shobdo/actions/workflows/ci.yml)
-- **[Rambler-Bangla](https://github.com/muhib-karim/Rambler-Bangla)**: Bengali-first voice typing and Morphe patch suite for Gboard 18.5.4 with **13,000+** release downloads, fail-closed fingerprint guards, and device-free CI verification. Source only, no APKs. [Site](https://muhib-karim.github.io/Rambler-Bangla/) [![CI](https://github.com/muhib-karim/Rambler-Bangla/actions/workflows/ci.yml/badge.svg)](https://github.com/muhib-karim/Rambler-Bangla/actions/workflows/ci.yml)
+- **[Rambler-Bangla](https://github.com/muhib-karim/Rambler-Bangla)**: Bengali-first voice typing and Morphe patch suite for Gboard 18.5.4 with **22,000+** release downloads, fail-closed fingerprint guards, and device-free CI verification. Source only, no APKs. [Site](https://muhib-karim.github.io/Rambler-Bangla/) [![CI](https://github.com/muhib-karim/Rambler-Bangla/actions/workflows/ci.yml/badge.svg)](https://github.com/muhib-karim/Rambler-Bangla/actions/workflows/ci.yml)
 - **[sitara](https://github.com/muhib-karim/sitara)**: multi-platform Liquid Glass music studio for Android, Desktop & Web PWA powered by Rust SIMD128/WASM, AutoEQ, SponsorBlock, and word-by-word lyrics (`25` releases). [Site](https://muhib-karim.github.io/sitara/) [![CI](https://github.com/muhib-karim/sitara/actions/workflows/ci.yml/badge.svg)](https://github.com/muhib-karim/sitara/actions/workflows/ci.yml)
 - **[google-photos-toolbox](https://github.com/muhib-karim/google-photos-toolbox)**: zero-dependency, 100% client-side Google Photos v2.0 Pro organizer, IndexedDB delta indexer, Immich/PhotoPrism migration bridge, Takeout cloud reconciler, non-lossy duplicate merger, and quota forecaster across Desktop & Mobile browsers (CWS MV3, Firefox XPI, Userscript, Bookmarklet), accelerated with `rust/gptb-wasm` (80.9 KB `.wasm`: 11.5x quota forecast, 7.09x album union, 3.79x dHash MIH) and verified across both Pure-TS and WASM suites. [Site](https://muhib-karim.github.io/google-photos-toolbox/) [![CI](https://github.com/muhib-karim/google-photos-toolbox/actions/workflows/ci.yml/badge.svg)](https://github.com/muhib-karim/google-photos-toolbox/actions/workflows/ci.yml)
 - **[universal-android-flasher](https://github.com/muhib-karim/universal-android-flasher)** (`v2.2.2`): open-source phone-to-phone Android USB OTG and browser WebUSB OS installer (Odin/LOKE, Sparse Fastboot, ADB Sideload, 638+ phones, 56 OEMs, 15 OS ecosystems) accelerated with `rust/flasher-fast` (C-ABI + 81.8 KB `.wasm`: 62.0x native / 12.96x WASM LZ4 decompression, 28.0x native / 4.50x WASM SHA-256). [Site](https://muhib-karim.github.io/universal-android-flasher/) [![CI](https://github.com/muhib-karim/universal-android-flasher/actions/workflows/ci.yml/badge.svg)](https://github.com/muhib-karim/universal-android-flasher/actions/workflows/ci.yml)
