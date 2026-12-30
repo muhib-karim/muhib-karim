@@ -1,45 +1,45 @@
 {
   "owner": "muhib-karim",
-  "generated_at": "2026-12-29T14:20:03Z",
-  "public_repos": 35,
-  "active_public_repos": 31,
+  "generated_at": "2026-12-30T13:28:57Z",
+  "public_repos": 26,
+  "active_public_repos": 22,
   "archived_public_repos": 4,
   "total_stars": 41,
-  "total_forks": 17,
-  "published_releases": 249,
-  "github_release_downloads": 26916,
-  "open_vsx_downloads": 12590,
-  "total_verified_downloads": 39506,
+  "total_forks": 11,
+  "published_releases": 237,
+  "github_release_downloads": 27620,
+  "open_vsx_downloads": 12625,
+  "total_verified_downloads": 40245,
   "open_vsx_extensions": [
     {
       "id": "ai-dev-2024/claude-proxy-status",
       "repo": "Claude-Proxy-Extension",
       "version": "4.3.0",
-      "downloads": 10957
+      "downloads": 10982
     },
     {
       "id": "ai-dev-2024/antigravity-workflow-kit",
       "repo": "antigravity-workflow-kit",
       "version": "3.0.2",
-      "downloads": 1633
+      "downloads": 1643
     }
   ],
   "top_projects": [
     {
       "name": "Rambler-Bangla",
-      "total_downloads": 23757,
-      "github_downloads": 23757,
+      "total_downloads": 24443,
+      "github_downloads": 24443,
       "open_vsx_downloads": 0,
-      "stars": 17,
+      "stars": 18,
       "forks": 0,
-      "releases": 112,
+      "releases": 113,
       "source": "GitHub Releases"
     },
     {
       "name": "Claude-Proxy-Extension",
-      "total_downloads": 10971,
-      "github_downloads": 14,
-      "open_vsx_downloads": 10957,
+      "total_downloads": 10998,
+      "github_downloads": 16,
+      "open_vsx_downloads": 10982,
       "stars": 0,
       "forks": 0,
       "releases": 1,
@@ -47,9 +47,9 @@
     },
     {
       "name": "antigravity-workflow-kit",
-      "total_downloads": 1674,
-      "github_downloads": 41,
-      "open_vsx_downloads": 1633,
+      "total_downloads": 1685,
+      "github_downloads": 42,
+      "open_vsx_downloads": 1643,
       "stars": 0,
       "forks": 0,
       "releases": 7,
@@ -57,8 +57,8 @@
     },
     {
       "name": "humming-keyboard",
-      "total_downloads": 1341,
-      "github_downloads": 1341,
+      "total_downloads": 1367,
+      "github_downloads": 1367,
       "open_vsx_downloads": 0,
       "stars": 1,
       "forks": 3,
@@ -80,12 +80,12 @@
     {
       "name": "Rambler-Bangla",
       "archived": false,
-      "stars": 17,
+      "stars": 18,
       "forks": 0,
-      "releases": 112,
-      "github_downloads": 23757,
+      "releases": 113,
+      "github_downloads": 24443,
       "open_vsx_downloads": 0,
-      "total_downloads": 23757,
+      "total_downloads": 24443,
       "source": "GitHub Releases"
     },
     {
@@ -94,9 +94,9 @@
       "stars": 0,
       "forks": 0,
       "releases": 1,
-      "github_downloads": 14,
-      "open_vsx_downloads": 10957,
-      "total_downloads": 10971,
+      "github_downloads": 16,
+      "open_vsx_downloads": 10982,
+      "total_downloads": 10998,
       "source": "Open VSX + GitHub"
     },
     {
@@ -105,9 +105,9 @@
       "stars": 0,
       "forks": 0,
       "releases": 7,
-      "github_downloads": 41,
-      "open_vsx_downloads": 1633,
-      "total_downloads": 1674,
+      "github_downloads": 42,
+      "open_vsx_downloads": 1643,
+      "total_downloads": 1685,
       "source": "Open VSX + GitHub"
     },
     {
@@ -116,9 +116,9 @@
       "stars": 1,
       "forks": 3,
       "releases": 17,
-      "github_downloads": 1341,
+      "github_downloads": 1367,
       "open_vsx_downloads": 0,
-      "total_downloads": 1341,
+      "total_downloads": 1367,
       "source": "GitHub Releases"
     },
     {
@@ -138,9 +138,9 @@
       "stars": 1,
       "forks": 0,
       "releases": 29,
-      "github_downloads": 420,
+      "github_downloads": 430,
       "open_vsx_downloads": 0,
-      "total_downloads": 420,
+      "total_downloads": 430,
       "source": "GitHub Releases"
     },
     {
@@ -149,9 +149,9 @@
       "stars": 0,
       "forks": 0,
       "releases": 30,
-      "github_downloads": 268,
+      "github_downloads": 273,
       "open_vsx_downloads": 0,
-      "total_downloads": 268,
+      "total_downloads": 273,
       "source": "GitHub Releases"
     },
     {
@@ -160,9 +160,9 @@
       "stars": 1,
       "forks": 0,
       "releases": 4,
-      "github_downloads": 164,
+      "github_downloads": 166,
       "open_vsx_downloads": 0,
-      "total_downloads": 164,
+      "total_downloads": 166,
       "source": "GitHub Releases"
     },
     {
@@ -171,9 +171,9 @@
       "stars": 1,
       "forks": 0,
       "releases": 6,
-      "github_downloads": 98,
+      "github_downloads": 99,
       "open_vsx_downloads": 0,
-      "total_downloads": 98,
+      "total_downloads": 99,
       "source": "GitHub Releases"
     },
     {
@@ -182,20 +182,20 @@
       "stars": 0,
       "forks": 0,
       "releases": 3,
-      "github_downloads": 64,
+      "github_downloads": 71,
       "open_vsx_downloads": 0,
-      "total_downloads": 64,
+      "total_downloads": 71,
       "source": "GitHub Releases"
     },
     {
       "name": "Antigravity-Claude-Code-Proxy",
       "archived": false,
-      "stars": 14,
+      "stars": 13,
       "forks": 7,
       "releases": 4,
-      "github_downloads": 63,
+      "github_downloads": 64,
       "open_vsx_downloads": 0,
-      "total_downloads": 63,
+      "total_downloads": 64,
       "source": "GitHub Releases"
     },
     {
@@ -210,17 +210,6 @@
       "source": "GitHub Releases"
     },
     {
-      "name": "openclaw-desktop",
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "releases": 2,
-      "github_downloads": 15,
-      "open_vsx_downloads": 0,
-      "total_downloads": 15,
-      "source": "GitHub Releases"
-    },
-    {
       "name": "api-vv-toolkit",
       "archived": false,
       "stars": 0,
@@ -229,28 +218,6 @@
       "github_downloads": 14,
       "open_vsx_downloads": 0,
       "total_downloads": 14,
-      "source": "GitHub Releases"
-    },
-    {
-      "name": "OpenSH",
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "releases": 6,
-      "github_downloads": 10,
-      "open_vsx_downloads": 0,
-      "total_downloads": 10,
-      "source": "GitHub Releases"
-    },
-    {
-      "name": "code-video-kit",
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "releases": 1,
-      "github_downloads": 7,
-      "open_vsx_downloads": 0,
-      "total_downloads": 7,
       "source": "GitHub Releases"
     },
     {
@@ -265,25 +232,14 @@
       "source": "GitHub Releases"
     },
     {
-      "name": "codegraph",
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "releases": 3,
-      "github_downloads": 6,
-      "open_vsx_downloads": 0,
-      "total_downloads": 6,
-      "source": "GitHub Releases"
-    },
-    {
       "name": "dsh-warden",
       "archived": false,
       "stars": 0,
       "forks": 0,
       "releases": 1,
-      "github_downloads": 5,
+      "github_downloads": 6,
       "open_vsx_downloads": 0,
-      "total_downloads": 5,
+      "total_downloads": 6,
       "source": "GitHub Releases"
     },
     {
@@ -342,62 +298,7 @@
       "source": "GitHub Releases"
     },
     {
-      "name": "opencode-superapp",
-      "archived": false,
-      "stars": 0,
-      "forks": 6,
-      "releases": 0,
-      "github_downloads": 0,
-      "open_vsx_downloads": 0,
-      "total_downloads": 0,
-      "source": "GitHub Releases"
-    },
-    {
-      "name": "bangla-llm-eval",
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "releases": 1,
-      "github_downloads": 0,
-      "open_vsx_downloads": 0,
-      "total_downloads": 0,
-      "source": "GitHub Releases"
-    },
-    {
-      "name": "codex-manager",
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "releases": 0,
-      "github_downloads": 0,
-      "open_vsx_downloads": 0,
-      "total_downloads": 0,
-      "source": "GitHub Releases"
-    },
-    {
-      "name": "gptk-date-restorer",
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "releases": 0,
-      "github_downloads": 0,
-      "open_vsx_downloads": 0,
-      "total_downloads": 0,
-      "source": "GitHub Releases"
-    },
-    {
       "name": "homebrew-humming",
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "releases": 0,
-      "github_downloads": 0,
-      "open_vsx_downloads": 0,
-      "total_downloads": 0,
-      "source": "GitHub Releases"
-    },
-    {
-      "name": "markdown-resume-micro",
       "archived": false,
       "stars": 0,
       "forks": 0,
